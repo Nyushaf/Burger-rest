@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <a class="logo" href="index.html"><img src="te7582.jpg" alt="logo" width="130px"></a>
+    </div>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <input type="checkbox" id="checkbox_toggle" />
+            <label for="checkbox_toggle" class="hamburger">&#9776;</label>
+            <div class="menu">
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </div>
+        </ul>
+    </nav>
+    <div class="header">
+        <h2>Contact us</h2>
+    </div>
+
+    <form 
+    action="https://formspree.io/f/xeqdaqlg"
+    method="POST">
+    
+        <input type="hidden" name="_language" value="en" />
+        <div class="contact-form">
+            <div class="box">
+                <div class="header">
+                    <label>
+                        Name:
+                        <br>
+                        <input type="text" class="input-text" name="name" placeholder="Your Name..." required="">
+                    </label>
+                </div>
+                <br>
+                <div class="header">
+                    <label>
+                        Your email:
+                        <br>
+                        <input type="email" class="input-text" name="email" placeholder="Your email..." required="">
+                    </label>
+                </div>
+            </div>
+            <div class="header">
+                <label>
+                    Your message:
+                    <br>
+                    <textarea class="input-text message" name="message" placeholder="Type your massage..." required=""></textarea>
+                </label>
+            </div>
+            <img class="image-contact" src="male-holding.jpg" alt="male-holding" width="300px">
+        </div>
+        <br>
+        <div class="header">
+            <button class="btn send" type="submit">Send Message</button>
+        </div>
+    </form>
+
+    <div class="footer">
+        <p class="par">Contacts</p>
+        <div>
+            <a href="https://www.facebook.com/CAVUKitchenBar" target="_blank"><img src="face2.png" alt="facebook" width="40px"></a>
+            <a href="https://www.instagram.com/CAVUkitchenbar/" target="_blank"><img src="inst2.png" alt="instagram" width="50px"></a>
+        </div>
+        <p class="phoneNumber">+1 604 666-55-33</p>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
